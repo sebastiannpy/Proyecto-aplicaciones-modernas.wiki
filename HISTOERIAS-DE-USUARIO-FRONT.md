@@ -4,7 +4,7 @@
 
 ### - Como usuario requiero una interfaz principal con diferentes opciones que tengan todas las funcionalidades que requiero.
 
-### - Como usuario requiero una interfaz en la que pueda ver el catalogo de productos, en donde pueda filtrar los productos requeridos.
+### - **Como usuario requiero una interfaz en la que pueda ver el catalogo de productos, en donde pueda filtrar los productos requeridos.**
 
 ### - Como usuario requiero poder ver la descripción del producto el cual deseo adquirir, en donde encuentre breve detalles.
 
@@ -16,6 +16,8 @@
 
 ### - Como usuario requiero saber el tiempo de llegada de mi producto. 
 
-### - Como usuario registrado requiero recibir una confirmación mi de compra en mi Correo electrónico. 
+### - Como usuario registrado requiero recibir una confirmación mi de compra en mi correo electrónico. 
 
-### -  Como usuario, necesito poder registrar mis datos en un log-in visualmente aceptable, en donde mis datos queden guardados para poder ingresar en un futuro con los datos registrados 
+### - Como usuario requiero poder 
+
+### -  Como usuario requiero poder registrar mis datos en un log-in visualmente aceptable, en donde mis datos queden guardados para poder ingresar en un futuro con los datos registrados 
