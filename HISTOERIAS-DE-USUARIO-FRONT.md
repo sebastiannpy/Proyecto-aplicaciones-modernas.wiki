@@ -4,7 +4,7 @@
 
 ### - Como usuario requiero una interfaz principal en donde pueda encontrar los diferentes servicio  y/o productos organizados en paneles, un body en donde encuentre los productos destacados e información  de contacto. 
 
-### - *Como usuario requiero una interfaz en la que pueda ver el catalogo de productos, en donde pueda filtrar los productos requeridos*.
+### **- Como usuario requiero una interfaz en la que pueda ver el catalogo de productos, en donde pueda filtrar los productos requeridos.**
 
 ### - Como usuario requiero poder ver la descripción del producto el cual deseo adquirir, en donde encuentre breve detalles.
 
