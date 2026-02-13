@@ -1,7 +1,21 @@
+# HISTORIAD DE USUARIO FRONT
 
+ 
 
-### -  Como usuario, necesito poder registrar mis datos en un log-in visualmente aceptable, en donde mis datos queden guardados para poder ingresar en un futuro con los datos registrados  
+### - Como usuario requiero una interfaz principal con diferentes opciones que tengan todas las funcionalidades que requiero.
 
-### - Como usuario, requiero una interfaz con una paleta de colores moderada, una interfaz principal con diferentes opciones que tengan todas las funcionalidades que requiero
+### - Como usuario requiero una interfaz en la que pueda ver el catalogo de productos, en donde pueda filtrar los productos requeridos.
 
-### - Como usuario requiero una interfaz 
+### - Como usuario requiero poder ver la descripción del producto el cual deseo adquirir, en donde encuentre breve detalles.
+
+### - Como usuario requiero poder adquirir al carrito el/los producto/s correctamente.
+
+### - Como usuario requiero poder confirmar mi dirección de residencia para poder recibir mi/s producto/s
+
+### - Como usuario requiero poder realizar el "pago" en donde encuentre diferentes métodos de pago.  
+
+### - Como usuario requiero saber el tiempo de llegada de mi producto. 
+
+### - Como usuario registrado requiero recibir una confirmación mi de compra en mi Correo electrónico. 
+
+### -  Como usuario, necesito poder registrar mis datos en un log-in visualmente aceptable, en donde mis datos queden guardados para poder ingresar en un futuro con los datos registrados 
