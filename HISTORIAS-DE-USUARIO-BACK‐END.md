@@ -17,3 +17,7 @@
 9. Como sistema, quiero generar una orden de compra con un identificador único después de cada transacción exitosa, para asegurar la trazabilidad del pedido.
 
 10. Como sistema, quiero enviar automáticamente un correo de confirmación después de una compra exitosa, para notificar al usuario sobre los detalles de su pedido.
+
+11. Como sistema, quiero almacenar y asociar las reseñas y calificaciones a los productos y usuarios correspondientes para mostrar valoración confiable en el frontend.
+
+12.
