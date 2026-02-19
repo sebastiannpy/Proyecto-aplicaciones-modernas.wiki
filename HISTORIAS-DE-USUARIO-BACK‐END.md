@@ -20,4 +20,4 @@
 
 11. Como sistema, quiero almacenar y asociar las reseñas y calificaciones a los productos y usuarios correspondientes para mostrar valoración confiable en el frontend.
 
-12.
+12.Como sistema, quiero detectar automáticamente los cambios en el estado del pedido y generar una notificación para el usuario, para infórmele cuando su pedido pase de pendiente, enviado o entregado.
