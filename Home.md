@@ -1,2 +1,2 @@
-# # Welcome to the Proyecto-aplicaciones-modernas wiki!
+# Welcome to the Proyecto-aplicaciones-modernas wiki!
 
