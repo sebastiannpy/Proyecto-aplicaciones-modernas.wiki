@@ -17,3 +17,7 @@
 9. Como usuario, quiero registrarme en la plataforma mediante un formulario claro y validado, para almacenar mis datos y agilizar futuras compras.
 
 10. Como usuario, quiero que los productos agregados al carrito se mantengan guardados aunque cierre la página o recargue el navegador, para no perder mi selección antes de finalizar la compra.
+
+11. Como usuario registrado, quiero poder mirar una selección del estado de mi pedido desde mi perfil para consultar el estado actual de mi pedido ( pendiente, enviado o entregado) sin necesidad de comunicarme con soporte.
+
+12. Como usuario, quiero poder calificar y dejar reseña de los productos que he comprado, para compatir mi experiencia y ayudar a otros compradores.
