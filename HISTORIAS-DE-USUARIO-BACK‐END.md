@@ -1,12 +1,12 @@
-1. Como administrador, quiero crear, editar y eliminar productos en la base de datos, para mantener actualizado el catálogo disponible en el sistema y evitar que el usuario realice compras sin existencia.
+1. Como administrador, quiero crear, editar y eliminar productos en la base de datos, para mantener actualizado el catálogo disponible en el sistema.
 
-2. Como administrador, quiero organizar los productos por categorías almacenadas en la base de datos, para permitir una correcta clasificación y filtrado en el frontend.
+2. Como administrador, quiero poder organizar los productos por categorías almacenadas en la base de datos, para permitir una correcta clasificación y filtrado en el frontend.
 
-3. Como sistema, quiero proporcionar endpoints que permitan listar y filtrar productos por categoría, precio o disponibilidad, para responder correctamente a las solicitudes del frontend.
+3. Como usuario quiero encontrar funciones que permitan enlistar y filtrar productos por categoría, precio, para responder correctamente a las solicitudes del frontend.
 
-4. Como sistema, quiero almacenar temporalmente los productos seleccionados por el usuario en el carrito, para mantener la integridad de la compra antes del pago.
+4. Como administrador quiero que mi sistema pueda guardar, agregar y eliminar, para que mi base de datos guarde los items seleccionados.   
 
-5. Como sistema, quiero validar la disponibilidad de stock antes de confirmar una compra, para evitar la venta de productos agotados.
+5. Como usuario quiero poder registrarme para mayor accesibilidad en compras futuras.
 
 6. Como sistema, quiero registrar y almacenar de forma segura la información de los usuarios, para permitir autenticación y futuras compras.
 
